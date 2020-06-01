@@ -1,3 +1,0 @@
-Cellular-Automata-Linear Wiki
-
-Here are some of the selected results generated for (W,H)=(1001,401), P=5, each provided with corresponding ID. 
